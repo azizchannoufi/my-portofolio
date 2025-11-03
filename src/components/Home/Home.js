@@ -4,10 +4,17 @@ import homeLogo from "../../Assets/home-main.svg";
 import Particle from "../Particle";
 import Home2 from "./Home2";
 import Type from "./Type";
+import SEO from "../SEO";
 
 function Home() {
   return (
     <section>
+      <SEO
+        title="Home"
+        description="Welcome to Aziz Channoufi's portfolio. Mobile Developer and Full Stack Developer from Tunisia specializing in React.js, Node.js, JavaScript, Dart, and Blockchain technologies."
+        keywords="Aziz Channoufi, Mobile Developer, Full Stack Developer, React Developer, JavaScript Developer, Tunisia, Portfolio, Web Developer"
+        url="https://your-domain.netlify.app/"
+      />
       <Container fluid className="home-section" id="home">
         <Particle />
         <Container className="home-content">

@@ -2,6 +2,7 @@ import React, { useState, useEffect } from "react";
 import { Container, Row } from "react-bootstrap";
 import Button from "react-bootstrap/Button";
 import Particle from "../Particle";
+import SEO from "../SEO";
 import pdf from "../../Assets/../Assets/Soumyajit_Behera-BIT_MESRA.pdf";
 import { AiOutlineDownload } from "react-icons/ai";
 import { Document, Page, pdfjs } from "react-pdf";
@@ -17,6 +18,12 @@ function ResumeNew() {
 
   return (
     <div>
+      <SEO
+        title="Resume"
+        description="Download Aziz Channoufi's resume/CV. Mobile Developer and Full Stack Developer with experience in React.js, Node.js, JavaScript, Dart, and Blockchain technologies."
+        keywords="Aziz Channoufi, Resume, CV, Mobile Developer, Full Stack Developer, React.js, Node.js, JavaScript Developer, Tunisia"
+        url="https://your-domain.netlify.app/resume"
+      />
       <Container fluid className="resume-section">
         <Particle />
         <Row style={{ justifyContent: "center", position: "relative" }}>

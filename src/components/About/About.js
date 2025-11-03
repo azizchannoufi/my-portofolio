@@ -6,10 +6,17 @@ import Techstack from "./Techstack";
 import Aboutcard from "./AboutCard";
 import laptopImg from "../../Assets/about.png";
 import Toolstack from "./Toolstack";
+import SEO from "../SEO";
 
 function About() {
   return (
     <Container fluid className="about-section">
+      <SEO
+        title="About"
+        description="Learn more about Aziz Channoufi - Mobile Developer at Mint It, Tunisia. Professional skillset includes React.js, Node.js, JavaScript, Dart, MongoDB, PostgreSQL, and more. View GitHub contributions and technical expertise."
+        keywords="Aziz Channoufi, About, Mobile Developer, Tunisia, Mint It, Skills, Technologies, React.js, Node.js, JavaScript, Dart, MongoDB, PostgreSQL, GitHub"
+        url="https://your-domain.netlify.app/about"
+      />
       <Particle />
       <Container>
         <Row style={{ justifyContent: "center", padding: "10px" }}>

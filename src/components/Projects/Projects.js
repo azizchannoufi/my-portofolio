@@ -2,6 +2,7 @@ import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import ProjectCard from "./ProjectCards";
 import Particle from "../Particle";
+import SEO from "../SEO";
 import leaf from "../../Assets/Projects/leaf.png";
 import emotion from "../../Assets/Projects/emotion.png";
 import editor from "../../Assets/Projects/codeEditor.png";
@@ -12,6 +13,12 @@ import bitsOfCode from "../../Assets/Projects/blog.png";
 function Projects() {
   return (
     <Container fluid className="project-section">
+      <SEO
+        title="Projects"
+        description="View Aziz Channoufi's recent projects and works. Portfolio includes web applications, mobile apps, AI/ML projects, and more built with React.js, Node.js, and modern technologies."
+        keywords="Aziz Channoufi, Projects, Portfolio, Web Development, Mobile Development, React.js, Node.js, JavaScript, Full Stack Projects, Open Source"
+        url="https://your-domain.netlify.app/project"
+      />
       <Particle />
       <Container>
         <h1 className="project-heading">
